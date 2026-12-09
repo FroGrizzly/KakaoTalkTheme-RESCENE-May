@@ -3,17 +3,22 @@
 걸그룹 **리센느(RESCENE)** 멤버 **메이(May)**의 상징색 **Portica (`#ECD25B`)**와 프루티 플로럴 감성을 바탕으로 [KakaoTalk Theme Studio](https://frogrizzly.github.io/KakaoTalkThemeStudio/)에서 제작한 카카오톡 iOS·Android 공개 테마입니다.
 
 - 패키지 ID: `com.kakao.talk.theme.rescenemay`
-- 버전: `1.0.0` (`versionCode: 100`)
+- 버전: `1.1.0` (`versionCode: 110`)
 - 스타일: 라이트 모드 (`Portica Cream & Warm Honey`)
-- 이미지 라이선스: **100% Wikimedia Commons Creative Commons (CC BY 1.0 / 3.0 / 4.0) 5종** — 순환 기본 프로필 3종 및 하단 탭 5종 전원 서로 다른 CC BY 사진 적용
-- 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 / 통과 65건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 / 통과 8건 (`studio/validation-android.md`)
+- 비밀번호 잠금화면: 오너 제공 모찌 왁뿌볼 실물 사진 배경 + 솔파스튜디오 《안원잘부》 공식 굿즈 `모찌 왁뿌볼 [메이]` 암호 도트 4종(미입력 화이트·말차 온전한 모찌 → 입력 시 바삭 깨진 모찌) + iOS 키패드 눌림 하이라이트 (`passcodeKeypadPressed.png`)
+- 이미지 출처: Wikimedia Commons CC BY 5종 + 오너 제공 암호 배경 사진 + 공식 굿즈 모찌 왁뿌볼 도트 (상세는 `CREDITS.md`)
+- 검증 결과: iOS `.ktheme` 오류 0건 / 경고 0건 / 통과 66건 (`studio/validation-ios.md`), Android 프로젝트 오류 0건 / 경고 0건 / 통과 8건 (`studio/validation-android.md`)
 - 바로 열기: **[스튜디오에서 실시간 미리보기 · 편집하기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?repo=FroGrizzly/KakaoTalkTheme-RESCENE-May)** · **[검증기에서 열기](https://frogrizzly.github.io/KakaoTalkThemeStudio/?mode=validator&repo=FroGrizzly/KakaoTalkTheme-RESCENE-May)**
 
 ## 미리보기
 
-| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 메인 목록 배경 (`1125×2436`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1125×2436`) | Android 스플래시 (`1080×1920`) |
+| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 메인 목록 배경 (`1125×2436`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1170×2532`) | Android 스플래시 (`1080×1920`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | ![테마 아이콘](previews/theme-icon.png) | ![기본 프로필](previews/default-profile.png) | ![메인 배경](previews/main-bg.jpg) | ![대화방 배경](previews/chat-bg.jpg) | ![암호 잠금화면](previews/passcode-bg.jpg) | ![Android 스플래시](previews/splash-android.jpg) |
+
+### 암호 입력 모찌 왁뿌볼 도트 4종 (미입력 / 입력 상태)
+
+![암호 입력 모찌 왁뿌볼 도트](previews/passcode-bullets.png)
 
 ### 하단 탭 버튼 5종 (CC BY 메이 포트레이트 5종 + 탭 기능 배지 · 비활성 / 활성)
 
