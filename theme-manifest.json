@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "visibility": "public",
+  "hidden": false,
+  "name": "RESCENE May · Portica Cream",
+  "summary": "리센느(RESCENE) 메이의 상징색 Portica(#ECD25B)와 프루티 플로럴 감성을 담은 라이트 크림 카카오톡 테마 (100% CC BY)",
+  "tags": [
+    "RESCENE",
+    "리센느",
+    "May",
+    "메이",
+    "라이트",
+    "Portica Cream"
+  ],
+  "kthemePath": "ios/rescene-may.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "profile": "previews/default-profile.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md"
+}

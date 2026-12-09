@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.kakao.talk.theme.rescenemay'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.kakao.talk.theme.rescenemay'
+        minSdk 24
+        targetSdk 35
+        versionCode 100
+        versionName '1.0.0'
+    }
+
+    sourceSets {
+        main {
+            res.srcDirs = ['src/main/res', 'src/main/theme']
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
