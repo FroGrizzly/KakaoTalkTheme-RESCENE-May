@@ -3,7 +3,7 @@
 걸그룹 **리센느(RESCENE)** 멤버 **메이(May)**의 상징색 **Portica (`#ECD25B`)**와 프루티 플로럴 감성을 바탕으로 [KakaoTalk Theme Studio](https://frogrizzly.github.io/KakaoTalkThemeStudio/)에서 제작한 카카오톡 iOS·Android 공개 테마입니다.
 
 - 패키지 ID: `com.kakao.talk.theme.rescenemay`
-- 버전: `1.1.0` (`versionCode: 110`)
+- 버전: `1.1.1` (`versionCode: 111`)
 - 스타일: 라이트 모드 (`Portica Cream & Warm Honey`)
 - 비밀번호 잠금화면: 오너 제공 모찌 왁뿌볼 실물 사진 배경 + 솔파스튜디오 《안원잘부》 공식 굿즈 `모찌 왁뿌볼 [메이]` 암호 도트 4종(미입력 화이트·말차 온전한 모찌 → 입력 시 바삭 깨진 모찌) + iOS 키패드 눌림 하이라이트 (`passcodeKeypadPressed.png`)
 - 이미지 출처: Wikimedia Commons CC BY 5종 + 오너 제공 암호 배경 사진 + 공식 굿즈 모찌 왁뿌볼 도트 (상세는 `CREDITS.md`)
@@ -12,7 +12,7 @@
 
 ## 미리보기
 
-| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 메인 목록 배경 (`1125×2436`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1170×2532`) | Android 스플래시 (`1080×1920`) |
+| 테마 아이콘 (`162×162`) | 기본 프로필 (`360×360`) | 메인 목록 배경 (`1125×2436`) | 대화방 배경 (`1125×2436`) | 암호 잠금화면 (`1170×1440`) | Android 스플래시 (`1080×1920`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | ![테마 아이콘](previews/theme-icon.png) | ![기본 프로필](previews/default-profile.png) | ![메인 배경](previews/main-bg.jpg) | ![대화방 배경](previews/chat-bg.jpg) | ![암호 잠금화면](previews/passcode-bg.jpg) | ![Android 스플래시](previews/splash-android.jpg) |
 

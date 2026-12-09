@@ -1,4 +1,4 @@
-# iOS `.ktheme` Validation Report (v1.1.0)
+# iOS `.ktheme` Validation Report (v1.1.1)
 
 - Format: `undefined`
 - Passed checks: **undefined**
