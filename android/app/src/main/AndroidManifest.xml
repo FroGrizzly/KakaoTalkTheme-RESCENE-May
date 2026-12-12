@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="com.kakao.talk.v2.theme" />
+
+    <queries>
+        <package android:name="com.kakao.talk" />
+    </queries>
+
     <application
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true">
+
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.1" />
 
         <activity
             android:name=".MainActivity"
@@ -16,13 +26,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
             <intent-filter>
-                <action android:name="com.kakao.talk.theme.intent.action.THEME_BUNDLE" />
-                <category android:name="android.intent.category.DEFAULT" />
+                <action android:name="com.kakao.talk.theme.action.MAIN" />
             </intent-filter>
         </activity>
-
-        <meta-data
-            android:name="com.kakao.talk.theme.style"
-            android:value="light" />
     </application>
 </manifest>
