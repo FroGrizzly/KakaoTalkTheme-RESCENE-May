@@ -1,6 +1,6 @@
 # 이미지 출처 및 라이선스 (Image Attribution)
 
-이 공개 저장소(`KakaoTalkTheme-RESCENE-May`, `v1.1.2`)는 리센느(RESCENE) 메이(May)의 Wikimedia Commons CC BY 원본 5종과, 오너가 직접 제공한 비밀번호 배경 사진 및 공식 굿즈 모찌 왁뿌볼 암호 도트 이미지를 사용했습니다. 각 이미지는 카카오톡 공식 테마 규격에 맞춰 비생성(결정적) 크롭·배경 제거·Portica Cream 가독성 스크림만 적용했습니다.
+이 공개 저장소(`KakaoTalkTheme-RESCENE-May`, `v1.1.3`)는 리센느(RESCENE) 메이(May)의 Wikimedia Commons CC BY 원본 5종과, 오너가 직접 제공한 비밀번호 배경 사진 및 공식 굿즈 모찌 왁뿌볼 암호 도트 이미지를 사용했습니다. 각 이미지는 카카오톡 공식 테마 규격에 맞춰 비생성(결정적) 크롭·배경 제거·Portica Cream 가독성 스크림만 적용했습니다.
 
 ## 1. File:May of RESCENE at Incheon Airport, 12 August 2026.png
 - 저작자: K-POPIT 케이팝잇

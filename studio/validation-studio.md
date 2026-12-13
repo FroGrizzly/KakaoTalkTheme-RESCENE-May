@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `RESCENE May · Portica Cream` (`studio-project`)
-- **검사 시각**: 2026-12-12T14:46:29.757Z
-- **결과 요약**: 오류 0건 / 경고 0건 / 안내 3건 / 통과 25건
+- **검사 시각**: 2026-12-13T02:16:58.459Z
+- **결과 요약**: 오류 0건 / 경고 0건 / 안내 3건 / 통과 27건
 
 ## 메타데이터
 - 이름: RESCENE May · Portica Cream
 - ID: `com.kakao.talk.theme.rescenemay`
-- 버전: 1.1.2
+- 버전: 1.1.3
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세
